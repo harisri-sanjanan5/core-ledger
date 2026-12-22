@@ -1,0 +1,28 @@
+-- Synthetic chart of accounts and customer accounts. All names and numbers are fictional.
+
+insert into ledger_account (account_number, customer_id, name, product, category, currency, status, interest_rate, day_count_basis) values
+    ('1000-100', null, 'Cash at Federal Reserve', 'GL', 'ASSET', 'USD', 'ACTIVE', 0, 360),
+    ('1200-100', null, 'Correspondent nostro USD', 'GL', 'ASSET', 'USD', 'ACTIVE', 0, 360),
+    ('1200-200', null, 'Correspondent nostro EUR', 'GL', 'ASSET', 'EUR', 'ACTIVE', 0, 360),
+    ('1300-100', null, 'Card settlement receivable', 'GL', 'ASSET', 'USD', 'ACTIVE', 0, 360),
+    ('2300-100', null, 'ACH settlement payable', 'GL', 'LIABILITY', 'USD', 'ACTIVE', 0, 360),
+    ('2310-100', null, 'Fedwire settlement payable', 'GL', 'LIABILITY', 'USD', 'ACTIVE', 0, 360),
+    ('2400-100', null, 'Interest payable on deposits', 'GL', 'LIABILITY', 'USD', 'ACTIVE', 0, 360),
+    ('3000-100', null, 'Shareholders equity USD', 'GL', 'EQUITY', 'USD', 'ACTIVE', 0, 360),
+    ('3000-200', null, 'Shareholders equity EUR', 'GL', 'EQUITY', 'EUR', 'ACTIVE', 0, 360),
+    ('4100-100', null, 'Fee income', 'GL', 'INCOME', 'USD', 'ACTIVE', 0, 360),
+    ('5100-100', null, 'Interest expense on deposits', 'GL', 'EXPENSE', 'USD', 'ACTIVE', 0, 360),
+    ('4001002001', 'CUST-1001', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.005000, 360),
+    ('4001002101', 'CUST-1001', 'Payroll account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.000000, 360),
+    ('4001002201', 'CUST-1001', 'Tax reserve', 'SAV1', 'LIABILITY', 'USD', 'ACTIVE', 0.042500, 365),
+    ('4001002002', 'CUST-1002', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.005000, 360),
+    ('4001002003', 'CUST-1003', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.005000, 360),
+    ('4001002004', 'CUST-1004', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.005000, 360),
+    ('4001002005', 'CUST-1005', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.005000, 360),
+    ('4001002006', 'CUST-1006', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.005000, 360),
+    ('4001002007', 'CUST-1007', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.000000, 360),
+    ('4001002008', 'CUST-1008', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'ACTIVE', 0.005000, 360),
+    ('4001002305', 'CUST-1005', 'Treasury reserve', 'SAV1', 'LIABILITY', 'USD', 'ACTIVE', 0.043750, 365),
+    ('4001002999', 'CUST-1099', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'CLOSED', 0.000000, 360),
+    ('4001003000', 'CUST-1098', 'Operating account', 'DDA1', 'LIABILITY', 'USD', 'BLOCKED', 0.000000, 360),
+    ('7001004001', 'CUST-1005', 'EUR operating account', 'DDA1', 'LIABILITY', 'EUR', 'ACTIVE', 0.000000, 360);
