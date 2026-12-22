@@ -1,0 +1,11 @@
+# Every change needs a human code owner's approval. Agents can open PRs; they cannot approve them.
+*                                                  @harisri-sanjanan5
+
+# Posting rules and balances: finance and risk sign-off as well.
+/src/main/java/com/aurenor/ledger/domain/          @harisri-sanjanan5
+/src/main/java/com/aurenor/ledger/application/     @harisri-sanjanan5
+/src/main/resources/db/migration/                  @harisri-sanjanan5
+/legacy/                                           @harisri-sanjanan5
+
+/.github/                                          @harisri-sanjanan5
+/AGENTS.md                                         @harisri-sanjanan5
