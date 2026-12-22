@@ -1,0 +1,12 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
+*.local.yml
+out/
+legacy/intaccr/build/
+legacy/intaccr/out/
